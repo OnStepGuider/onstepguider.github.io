@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392" height="120" viewBox="0 0 490 150" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">希望兼容哪款设备？填写 Issue 表单</title>
+  <desc id="desc">打开 GitHub 设备支持 Issue 表单，填写设备型号、用途和想完成的操作。</desc>
+  <defs>
+    <clipPath id="frame"><rect x="4" y="3" width="482" height="144" rx="16"/></clipPath>
+    <linearGradient id="sky" x2=".34" y2="1">
+      <stop stop-color="#0b1932"/>
+      <stop offset="1" stop-color="#113752"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx=".83" cy=".9" r=".75" gradientTransform="translate(0 .9) scale(1 1.19) translate(0 -.9)">
+      <stop stop-color="#fff4be"/>
+      <stop offset=".26" stop-color="#6bcfbd"/>
+      <stop offset=".57" stop-color="#24899a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#17678a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x2="1" y2="0">
+      <stop stop-color="#e5ffef"/>
+      <stop offset="1" stop-color="#b1e3ff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="spark" d="M0-8 1.45-1.8 7 0 1.45 1.8 0 8-1.45 1.8-7 0-1.45-1.8Z"/>
+    <path id="fir" d="M0 0-3 10-1.9 9-4.6 16-3.1 15-6.1 23-4.3 21-8 30-1 28-1 33H1V28L8 30 4.6 22 6.5 23 3.2 15 4.3 16 2.2 9.4 3 10Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="490" height="150" fill="url(#sky)"/>
+    <rect width="490" height="150" fill="url(#dusk)"/>
+    <!-- Crescent moon and two meteors -->
+    <g fill="#e6fff9">
+      <path opacity=".72" stroke="#e6fff9" stroke-linecap="round" stroke-width="1.9" d="M27 18h.1M75 22h.1M98 14h.1M156 26h.1M211 16h.1M237 73h.1M260 45h.1M265 96h.1M289 75h.1M310 26h.1M325 61h.1M358 17h.1M385 44h.1M408 22h.1M453 47h.1M461 77h.1"/>
+      <use xlink:href="#spark" transform="translate(192 22) scale(.54)"/>
+      <use xlink:href="#spark" transform="translate(251 21) scale(.38)"/>
+      <use xlink:href="#spark" transform="translate(354 61) scale(.63)"/>
+      <use xlink:href="#spark" transform="translate(435 23) scale(.46)"/>
+      <circle cx="302" cy="47" r="21" opacity=".065"/>
+      <path fill="#fff6d4" d="M301 33a14 14 0 1 0 14 19 13.2 13.2 0 0 1-14-19Z"/>
+    </g>
+    <path fill="url(#streak)" d="M260 37 328 0 262 38ZM320 83 407 34 322 84Z"/>
+    <circle cx="261" cy="37" r="1.4" fill="#fff"/>
+    <circle cx="321" cy="83" r="1" fill="#fff"/>
+    <!-- Blue hour over the observatory -->
+    <path fill="#2b6575" d="M122 149 223 114 242 105 263 109 297 93 310 97 321 93 340 99 357 90 385 97 425 93 450 82 456 83 490 70V150Z"/>
+    <path fill="#153f57" d="M0 94 58 129 119 138 171 130 204 134 233 121 247 118 272 111 308 119 328 112 347 106 401 105 431 99 463 85 490 91V150H0Z"/>
+    <path fill="#0f2a40" d="M0 124 37 131 104 135 129 134 233 126 268 117 301 123 348 119 401 106 433 112 457 96 475 98 490 93V150H0Z"/>
+    <g fill="#0b182a">
+      <path d="M0 135 60 143 150 145 201 138 223 139 266 134 304 126 330 120 348 119 362 111 399 110 423 114 452 109 490 96V150H0Z"/>
+      <use xlink:href="#fir" transform="translate(478 57) scale(1.7)"/>
+      <use xlink:href="#fir" transform="translate(460 74) scale(1.26)"/>
+      <use xlink:href="#fir" transform="translate(448 87) scale(.9)"/>
+      <use xlink:href="#fir" transform="translate(437 96) scale(.68)"/>
+      <use xlink:href="#fir" transform="translate(316 91) scale(1.11)"/>
+      <use xlink:href="#fir" transform="translate(328 104) scale(.66)"/>
+      <use xlink:href="#fir" transform="translate(302 106) scale(.81)"/>
+      <use xlink:href="#fir" transform="translate(291 117) scale(.46)"/>
+      <path d="M357 86a32 32 0 0 1 64 0Z"/>
+      <path fill="#62acae" d="M370 85q1-17 16-31l6 .2q-12 14-12 30.8Z"/>
+      <path transform="rotate(37 369 72)" d="M337 67H379V77H337ZM334 65H344V79H334Z"/>
+      <path d="M354 84H424V90H354ZM358 89H420V116H358ZM343 102H362V119H343ZM340 100H359V104H340Z"/>
+      <path fill="#245167" d="M355 87H423V88H355ZM362 91H371V114H362Z"/>
+      <path fill="#ffce82" d="M365 96H369V104H365ZM379 96H386V101H379ZM390 96H397V101H390ZM346 107H351V111H346Z"/>
+      <path stroke="#0b182a" stroke-width="1.8" d="M412 65V43M407 49H417"/>
+      <circle cx="412" cy="43" r="1.6" fill="#ff9c75"/>
+    </g>
+    <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-weight="700">
+      <text x="29" y="57" font-size="25" fill="#fff">希望兼容哪款设备？</text>
+      <g transform="translate(29 79)">
+        <rect width="208" height="44" rx="22" fill="#9af2e1"/>
+        <text x="18" y="29" font-size="20" fill="#0c2a35">填写 Issue 表单</text>
+        <path transform="translate(173 22)" stroke="#0c2a35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0H16 M9-7 16 0 9 7"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e16">
+  <title>地平线上 · OnStepGuider | Android 天文摄影控制台</title>
+  <link rel="canonical" href="https://onstepguider.github.io/">
+  <meta name="description" content="用安卓手机连接 OnStep / OnStepX 赤道仪、导星相机与主相机，完成三点极轴对准、离线星图寻星、多星导星和长曝光连拍。查看实测设备、下载 APK 或参与设备适配。">
+  <link rel="icon" href="assets/ic_launcher.png" type="image/png" sizes="192x192">
+  <link rel="preload" href="assets/orion-m42.jpg" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.8 1.3 3.5.9.1-.7.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.9 11.9 0 0 1 6 0C17.5 4.8 18.4 5 18.4 5c.7 1.7.2 3 .1 3.3a4.6 4.6 0 0 1 1.3 3.2c0 4.5-2.8 5.5-5.4 5.8.4.3.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  </svg>
+
+  <header class="wrap masthead">
+    <a class="brand" href="#home"><img src="assets/ic_launcher.png" width="48" height="48" alt="">OnStepGuider</a>
+    <nav id="navigation" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#features">核心功能</a>
+      <a href="#devices">设备兼容</a>
+      <a href="#join">参与贡献</a>
+      <a href="#credits">开源与致谢</a>
+      <a href="https://github.com/OnStepGuider/OnStepGuider/discussions/categories/出野分享">出野分享 <svg class="icon"><use href="#out"/></svg></a>
+    </nav>
+    <a class="github" href="https://github.com/OnStepGuider/OnStepGuider"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+    <button type="button" class="menu" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </header>
+  <main id="main">
+    <div class="opening" id="home">
+      <div class="hero wrap">
+        <div class="intro">
+          <a class="version" href="https://github.com/OnStepGuider/OnStepGuider/releases/tag/v0.1.5">
+            <span></span> v0.1.5 测试版 <svg class="icon"><use href="#next"/></svg>
+          </a>
+          <h1>地平线上</h1>
+          <p class="tagline">安卓上的天文摄影控制台</p>
+          <p class="summary">用手机连接 OnStep 赤道仪、导星相机和主相机，完成极轴对准、离线寻星、多星导星与长曝光连拍。</p>
+          <div class="actions">
+            <a class="button primary" href="https://cnb.cool/OnStepGuider/beta/-/releases" data-dialog="downloads" aria-haspopup="dialog">
+              <svg class="icon"><use href="#download"/></svg>下载 APK
+            </a>
+            <a class="button secondary" href="https://github.com/OnStepGuider/OnStepGuider/wiki">
+              <svg class="icon"><use href="#book"/></svg>使用手册
+            </a>
+          </div>
+          <p class="requirements">Android 7.0+ <b>·</b> 64 位 ARM <b>·</b> USB OTG</p>
+        </div>
+        <figure class="showcase" aria-label="星友实机拍摄记录" aria-roledescription="轮播图">
+          <div class="stage">
+            <a href="assets/preview-polar-d5100-adjustment.png" class="phone" data-dialog="viewer" aria-label="放大当前实机截图" aria-haspopup="dialog">
+              <img id="screen" src="assets/preview-polar-d5100-adjustment.png" width="1920" height="864" fetchpriority="high" alt="尼康 D5100 直读 RAW14 星场，三点采样后显示极轴微调结果，本次总误差为 6.4′">
+            </a>
+            <div class="field-notes" hidden>
+              <strong>图谱 1200KPF</strong>
+              <dl>
+                <div><dt>曝光</dt><dd>1 秒</dd></div>
+                <div><dt>增益</dt><dd>100</dd></div>
+                <div><dt>检出星点</dt><dd>10 颗</dd></div>
+              </dl>
+              <p>北向校准时丢星，正在等待重新锁定。</p>
+            </div>
+          </div>
+          <figcaption>
+            <div class="controls">
+              <button type="button" class="prev" aria-label="上一张"><svg class="icon"><use href="#next"/></svg></button>
+              <span id="slide-title" aria-live="polite">三点极轴微调 · D5100 实拍</span>
+              <button type="button" class="next" aria-label="下一张"><svg class="icon"><use href="#next"/></svg></button>
+            </div>
+            <div class="dots" role="group" aria-label="选择界面"></div>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="wrap credit">
+        <a href="https://www.eso.org/public/images/eso1723a/">背景图 · M42 猎户座大星云 · ESO/G. Beccari</a>
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0（裁切、叠色）</a>
+      </div>
+    </div>
+
+    <section class="features" id="features" aria-label="核心功能与操作教程">
+      <div class="wrap steps">
+        <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Three-Point-Polar-Alignment">
+          <svg class="feature-icon" viewBox="0 0 40 40"><circle cx="20" cy="20" r="13"/><path d="M20 1v10m0 18v10M1 20h10m18 0h10M20 14l1.5 4.5L26 20l-4.5 1.5L20 26l-1.5-4.5L14 20l4.5-1.5Z"/></svg>
+          <h2>三点极轴对准<svg class="icon"><use href="#out"/></svg></h2>
+          <p>拍下三处星场，看不到北极星也能对准极轴。</p>
+        </a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Sky-Chart-and-Simulation">
+          <svg class="feature-icon" viewBox="0 0 40 40"><path d="m9 25 5-13m4-2 13 5m1 4-8 11m-5 1-9-3M17 12l4 17"/><circle cx="7" cy="27" r="3"/><circle cx="15" cy="9" r="3"/><circle cx="22" cy="32" r="3"/><path d="M32 9q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7Z"/></svg>
+          <h2>离线星图与 GOTO<svg class="icon"><use href="#out"/></svg></h2>
+          <p>在星图上查找目标，连接赤道仪后控制镜筒转向。</p>
+        </a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">
+          <svg class="feature-icon" viewBox="0 0 40 40"><path d="M2 25h7l4-7 5 15 6-21 4 13h10M9 3q1 5 6 6-5 1-6 6-1-5-6-6 5-1 6-6Zm23 3v8m-4-4h8"/></svg>
+          <h2>多星导星<svg class="icon"><use href="#out"/></svg></h2>
+          <p>自动选星，跟踪多颗恒星，实时查看两轴误差曲线。</p>
+        </a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">
+          <svg class="feature-icon" viewBox="0 0 40 40"><path d="M6 11h5l3-5h12l3 5h5q3 0 3 3v16q0 3-3 3H6q-3 0-3-3V14q0-3 3-3Z"/><circle cx="20" cy="22" r="7"/><path d="M30 16h2M20 18v4l3 1"/></svg>
+          <h2>长曝光连拍<svg class="icon"><use href="#out"/></svg></h2>
+          <p>设定曝光和张数，配合导星抖动，等星点稳定再拍下一张。</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="devices" class="devices wrap">
+      <div class="equipment">
+        <h2>设备兼容性</h2>
+        <p>用支持 OTG 的安卓手机和有独立供电的 USB 扩展坞连接两台相机。OnStep / OnStepX 赤道仪可通过 Wi-Fi、蓝牙或 USB 串口连接。</p>
+        <div class="hardware-links">
+          <a class="text-link" href="assets/hardware-wiring.png" data-dialog="viewer" data-alt="手机通过 USB 扩展坞连接主相机和导星相机，蓝牙或 Wi-Fi 直连赤道仪" aria-haspopup="dialog">双相机接线图 <svg class="icon"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="assets/preview-mount-bluetooth.png" data-dialog="viewer" data-alt="赤道仪通过蓝牙 SPP 连接，右侧显示赤经、赤纬、高度和方位" aria-haspopup="dialog">蓝牙连接界面 <svg class="icon"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="assets/preview-skychart.png" data-dialog="viewer" data-alt="离线星图中选中了猎户座大星云 M42" aria-haspopup="dialog">离线星图界面 <svg class="icon"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="tested">
+          <h3>星友 0426 的实测组合</h3>
+          <p><strong>1200KPF 导星相机 + 尼康 D5100 单反</strong></p>
+          <p>已验证三点极轴对准、单反遥控拍摄和导星。其他机型的兼容性还需要大家一起确认。</p>
+        </div>
+      </div>
+      <div class="catalog">
+        <label class="search">
+          <svg viewBox="0 0 24 24" class="icon"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" placeholder="搜索相机型号或品牌，如 D5100、UVC" aria-label="搜索相机型号或品牌" autocomplete="off">
+        </label>
+        <div id="cameras">
+          <details data-keys="touptek 1200kpf 图谱">
+            <summary>ToupTek 图谱<span class="verified">1200KPF 导星已实测</span></summary>
+            <p>图谱及部分贴牌机型可用于导星或 FITS 拍摄。1200KPF 的主相机拍摄和其他机型均待实测。</p>
+          </details>
+          <details data-keys="nikon d5100 尼康 ptp raw14">
+            <summary>尼康单反<span class="verified">D5100 已实测</span></summary>
+            <p>D5100 已实测遥控拍摄和三点极轴对准。可选普通 USB PTP，或使用需要 v1.01b 固件和高速 USB 的 FReLIT RAW14 模式。其他型号及自动 B 门能力需逐一确认。</p>
+          </details>
+          <details><summary>UVC 免驱相机<span>待实测</span></summary><p>导星时可用多帧降噪。选作主相机后可拍 JPEG、录制无声 MP4。同一台相机一次只能承担一种用途。</p></details>
+          <details data-keys="zwo asi 振旺"><summary>ZWO ASI<span>待实测</span></summary><p>已接入导星、主相机 FITS 单拍与连拍，具体型号待实机验证。</p></details>
+          <details data-keys="player one 行星一号"><summary>Player One<span>待实测</span></summary><p>已接入导星、主相机 FITS 单拍与连拍，具体型号待实机验证。</p></details>
+          <details><summary>QHY5-II / QHY5L-II<span>实验性 · 待实测</span></summary><p>导星和主相机均采用 8 位采集，主相机可保存 FITS。</p></details>
+          <details data-keys="sony 索尼 alpha 微单 PC remote"><summary>索尼 Alpha 微单<span>实验性 · 待实测</span></summary><p>通过 USB PC Remote 连接，作为主相机使用。具体型号的握手、曝光与回传需实机确认。</p></details>
+          <details><summary>Android 系统相机<span>待实测</span></summary><p>可通过 Camera2 接口提供导星画面，暂不作为主相机拍摄。</p></details>
+        </div>
+        <p class="empty" hidden>还没收录这款设备。<a class="text-link" href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=device_support.yml">提交适配需求 <svg class="icon"><use href="#out"/></svg></a></p>
+      </div>
+    </section>
+
+    <section id="join" class="community wrap">
+      <h2>和星友一起完善地平线上</h2>
+      <p>哪怕只试了一台相机，写下型号、接法和结果，也能帮到下一位星友。</p>
+      <div class="cards">
+        <a href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=device_support.yml"><img width="392" height="120" src="assets/request-device.svg" alt="希望兼容哪款设备？填写设备支持 Issue 表单"></a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/CONTRIBUTING.md#设备适配"><img width="392" height="120" src="assets/contribute.svg" alt="帮助地平线上兼容更多设备，分享实测或参与开发"></a>
+      </div>
+      <div class="links">
+        <a href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=equipment.yml">报告故障</a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/CONTRIBUTING.md">贡献指南</a>
+        <a href="https://github.com/OnStepGuider/OnStepGuider/discussions/new?category=出野分享">分享出野记录 <svg class="icon"><use href="#out"/></svg></a>
+      </div>
+    </section>
+
+    <section class="credits wrap" id="credits" aria-label="开源与致谢">
+      <div class="people">
+        <h2>开发者与贡献者</h2>
+        <article>
+          <img src="assets/contributor_paomian.webp" width="60" height="60" alt="">
+          <div>
+            <h3><a href="https://space.bilibili.com/277748832">泡面不放辣就好了 <svg class="icon"><use href="#out"/></svg></a></h3>
+            <span>项目发起人 · 核心开发者</span>
+            <p>搭建工程框架，编写导星算法、赤道仪协议和星图底层代码，负责早期维护。</p>
+          </div>
+        </article>
+        <article>
+          <img src="assets/contributor_tifisht.png" width="60" height="60" alt="">
+          <div>
+            <h3><a href="https://github.com/tifisht">tifisht <svg class="icon"><use href="#out"/></svg></a></h3>
+            <span>项目维护者 · 核心开发者</span>
+            <p>长期维护项目，重新设计界面与交互，负责算法迁移测试与兼容性修复、单反控制和多设备适配，跟进并修复星友反馈的问题。</p>
+          </div>
+        </article>
+        <h3>实测与反馈</h3>
+        <p>感谢 <strong>0426</strong> 反复测试 1200KPF 和尼康 D5100，带回现场截图、日志和录屏。感谢 <strong>DIY 谐波赤道仪交流群</strong> 的星友分享设备组合、观测记录与改进建议。</p>
+        <a class="text-link" href="https://github.com/OnStepGuider/OnStepGuider/graphs/contributors">查看代码贡献记录 <svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <div class="projects">
+        <h2>开源项目致谢</h2>
+        <dl>
+          <div><dt>赤道仪控制协议</dt><dd><a href="https://github.com/hjd1964/OnStep">OnStep</a>、<a href="https://github.com/hjd1964/OnStepX">OnStepX</a></dd></div>
+          <div><dt>自动选星与导星助手</dt><dd><a href="https://github.com/OpenPHDGuiding/phd2">PHD2</a></dd></div>
+          <div><dt>离线星图</dt><dd><a href="https://github.com/Stellarium/stellarium-web-engine">Stellarium Web Engine</a></dd></div>
+          <div><dt>星场解算</dt><dd><a href="https://github.com/han-k59/astap">ASTAP</a></dd></div>
+          <div><dt>三点极轴代码移植</dt><dd><a href="https://github.com/Indigo2233/IndigoObservatory">IndigoObservatory</a></dd></div>
+          <div><dt>三点极轴算法参考</dt><dd><a href="https://github.com/isbeorn/nina.plugin.polaralignment">N.I.N.A. TPPA</a></dd></div>
+          <div><dt>UVC 相机采集</dt><dd><a href="https://github.com/jiangdongguo/AndroidUSBCamera">AndroidUSBCamera</a></dd></div>
+          <div><dt>USB 串口通信</dt><dd><a href="https://github.com/mik3y/usb-serial-for-android">usb-serial-for-android</a></dd></div>
+          <div><dt>QHY5L-II 传感器时序</dt><dd><a href="https://github.com/openastroproject/openastro">Open Astro Project</a></dd></div>
+        </dl>
+        <p>其他组件各自适用原许可。尼康 D5100 的 <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/app/src/main/assets/licenses/THIRD_PARTY_FRELIT.txt">FReLIT RAW14 驱动</a>仅限非商业用途。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="#home"><img src="assets/ic_launcher.png" alt="" width="36" height="36">OnStepGuider</a>
+    <div class="links">
+      <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Changelog">版本记录</a>
+      <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Troubleshooting">常见问题</a>
+      <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/README.md">开发者手册</a>
+      <a href="https://github.com/OnStepGuider/OnStepGuider#开源协议">源码与第三方许可</a>
+    </div>
+  </footer>
+  <dialog id="downloads" aria-labelledby="download-title">
+    <button type="button" class="close" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button>
+    <h2 id="download-title">下载地平线上</h2>
+    <p>适用于 Android 7.0 及以上的 64 位 ARM 系统。连接 USB 相机需要手机支持 OTG。</p>
+    <a class="button primary" href="https://cnb.cool/OnStepGuider/beta/-/releases">国内下载 · CNB 测试版 <svg class="icon"><use href="#out"/></svg></a>
+    <a class="button secondary" href="https://github.com/OnStepGuider/OnStepGuider/releases">GitHub Releases <svg class="icon"><use href="#out"/></svg></a>
+    <p>在发布页选择 <code>.apk</code> 安装包。<code>.sha256</code> 文件用于校验。</p>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div><span id="viewer-title"></span><a class="text-link" id="original" href="assets/preview-polar-d5100-adjustment.png" target="_blank" rel="noopener">查看原图 <svg class="icon"><use href="#out"/></svg></a>
+      <button type="button" class="close" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button>
+    </div>
+    <img id="zoom" src="assets/preview-polar-d5100-adjustment.png" alt="">
+  </dialog>
+</body>
+</html>

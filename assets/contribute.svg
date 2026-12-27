@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392" height="120" viewBox="0 0 490 150" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">帮助地平线上兼容更多设备 · 参与设备适配</title>
+  <desc id="desc">加入设备适配，分享真机测试结果，或贡献驱动和设备识别代码。</desc>
+  <defs>
+    <clipPath id="frame"><rect x="4" y="3" width="482" height="144" rx="16"/></clipPath>
+    <linearGradient id="sky" x2=".25" y2="1">
+      <stop stop-color="#101530"/>
+      <stop offset="1" stop-color="#342d63"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx=".81" cy=".91" r=".72" gradientTransform="translate(0 .91) scale(1 1.29) translate(0 -.91)">
+      <stop stop-color="#ffe2a2"/>
+      <stop offset=".21" stop-color="#ff9970"/>
+      <stop offset=".44" stop-color="#b76486" stop-opacity=".94"/>
+      <stop offset=".74" stop-color="#645399" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#544a96" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop offset=".46" stop-color="#101530" stop-opacity=".77"/>
+      <stop offset=".67" stop-color="#17173c" stop-opacity=".57"/>
+      <stop offset=".79" stop-color="#191a3d" stop-opacity="0"/>
+    </linearGradient>
+    <path id="spark" d="M0-8 1.45-1.8 7 0 1.45 1.8 0 8-1.45 1.8-7 0-1.45-1.8Z"/>
+    <path id="fir" d="M0 0-3 10-1.9 9-4.6 16-3.1 15-6.1 23-4.3 21-8 30-1 28-1 33H1V28L8 30 4.6 22 6.5 23 3.2 15 4.3 16 2.2 9.4 3 10Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="490" height="150" fill="url(#sky)"/>
+    <rect width="490" height="150" fill="url(#dusk)"/>
+    <!-- Star trails around the celestial pole -->
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#f7dac5" opacity=".37" d="M310 6a41 41 0 0 0 13 54m11 5 5 1M262 12a86 86 0 0 0 3 42M434 8a92 92 0 0 1-16 72M467 12a123 123 0 0 1-8 60"/>
+      <path stroke="#bfbaff" opacity=".43" d="M286 28a60 60 0 0 0 40 55M380 3a40 40 0 0 1-2 53M451 11a105 105 0 0 1-6 52"/>
+      <path stroke="#ffe6b9" opacity=".54" d="M332 11a21 21 0 0 0-3 24M248 12a100 100 0 0 0 8 59"/>
+    </g>
+    <rect width="490" height="150" fill="url(#shade)"/>
+    <g fill="#fff7e4">
+      <path opacity=".73" stroke="#fff7e4" stroke-linecap="round" stroke-width="1.9" d="M23 20h.1M81 25h.1M119 16h.1M185 23h.1M229 13h.1M233 77h.1M271 99h.1M299 17h.1M286 28h.1M321 86h.1M366 14h.1M452 26h.1M472 47h.1"/>
+      <circle cx="340" cy="24" r="8" opacity=".12"/>
+      <use xlink:href="#spark" x="340" y="24"/>
+      <use xlink:href="#spark" transform="translate(449 50) scale(.54)"/>
+      <use xlink:href="#spark" transform="translate(301 73) scale(.51)"/>
+      <use xlink:href="#spark" transform="translate(155 19) scale(.41)"/>
+    </g>
+    <!-- Mountain ridge and lights of the valley -->
+    <path fill="#70446b" d="M159 149 237 117 256 119 283 111 302 102 313 106 325 99 339 103 360 109 369 105 398 108 433 90 447 94 471 83 490 91V150Z"/>
+    <path fill="#3b3059" d="M0 109 33 118 65 129 106 133 129 131 168 134 194 127 215 119 254 103 276 115 286 114 318 122 376 119 411 110 433 111 466 98 490 95V150H0Z"/>
+    <path fill="#211e3b" d="M0 123 90 139 137 136 191 142 241 132 268 134 284 131 326 129 361 125 411 117 439 113 490 99V150H0Z"/>
+    <path stroke="#ffd391" stroke-width="1.8" stroke-linecap="round" d="M247 123h1m5 1h.5m11-1h1m8-3h.5m3 1h1m17 3h1m3-1h.5"/>
+    <g fill="#0c1021">
+      <path d="M130 150 239 143 292 139 333 129 356 125 390 127 411 122 439 124 450 119 490 109V150Z"/>
+      <use xlink:href="#fir" transform="translate(470 92) scale(.89)"/>
+      <use xlink:href="#fir" transform="translate(482 73) scale(1.37)"/>
+      <use xlink:href="#fir" transform="translate(456 99) scale(.75)"/>
+      <use xlink:href="#fir" transform="translate(444 110) scale(.49)"/>
+      <use xlink:href="#fir" transform="translate(332 112) scale(.63)"/>
+      <use xlink:href="#fir" transform="translate(322 103) scale(.96)"/>
+      <use xlink:href="#fir" transform="translate(311 117) scale(.6)"/>
+    </g>
+    <!-- Refractor, guide scope, camera and equatorial mount -->
+    <g transform="translate(399 77)" fill="#0c1021" stroke="#0c1021" stroke-linejoin="round">
+      <path stroke-width="3.4" d="M-6 2-28 50M6 2 27 49M0 3V49"/>
+      <path stroke-width="5.5" d="M-6 2-18 29M6 2 17 27M0 3V25"/>
+      <path fill="none" stroke-width="1.7" d="M-16 24 0 29 16 24Z"/>
+      <path d="M-9-4H9V3H-9ZM-6-11 0-20 8-14 5-3H-5Z"/>
+      <path stroke-width="3" d="M-6-25-26 8"/>
+      <path transform="rotate(31 -22 2)" d="M-29-3H-15V6H-29Z"/>
+      <g transform="translate(-2 -24) rotate(31)">
+        <path d="M-41-8H11V8H-41ZM-48-10H-31V10H-48ZM11-6H24V6H11ZM20-3H41V3H20Z"/>
+        <path d="M-18-10H-14V10H-18ZM3-10H7V10H3ZM-20 9H9V12H-20ZM-8-16H-5V-7H-8ZM-22-19H6V-14H-22Z"/>
+        <rect x="33" y="-8" width="15" height="16" rx="2"/>
+        <path stroke-width="2.5" d="M29-5V5M17-9V8"/>
+        <path stroke="#9c7b95" d="M-29-7H-20M-13-7H1M13-5H18"/>
+        <circle fill="#ff7046" stroke="none" cx="44" cy="-4" r="1.25"/>
+      </g>
+      <path fill="none" stroke-width="1.3" d="M38 0C45 25 15 22 8 5"/>
+    </g>
+    <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-weight="700">
+      <text x="29" y="57" font-size="25" fill="#fff">帮助地平线上兼容更多设备</text>
+      <g transform="translate(29 79)">
+        <rect width="186" height="44" rx="22" fill="#ffd1a2"/>
+        <text x="18" y="29" font-size="20" fill="#291b35">参与设备适配</text>
+        <path transform="translate(151 22)" stroke="#291b35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0H16 M9-7 16 0 9 7"/>
+      </g>
+    </g>
+  </g>
+</svg>

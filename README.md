@@ -1,0 +1,19 @@
+# 地平线上 · OnStepGuider 官网
+
+**[访问官网](https://onstepguider.github.io/)** · [安卓项目](https://github.com/OnStepGuider/OnStepGuider) · [下载 APK](https://github.com/OnStepGuider/OnStepGuider/releases) · [用户手册](https://github.com/OnStepGuider/OnStepGuider/wiki)
+
+本站由 GitHub Pages 从 `main` 分支根目录发布。直接打开 [index.html](index.html) 即可预览，无需构建。官网在本仓库独立维护。
+
+## 更新官网
+
+- 在 [index.html](index.html) 核对版本号、发布链接和已实测设备，保留待实测机型的说明。
+- 把图片放在 [assets/](assets/)，用相对路径引用。更新实机轮播时，一并核对 [site.js](site.js) 中的图注、测试条件和替代文本。
+- 推送前在电脑和手机上检查首页、轮播、接线图和下载入口。发布进度见 [Actions](https://github.com/OnStepGuider/onstepguider.github.io/actions)。
+
+## 来源与致谢
+
+官网迁自 [OnStepGuider 的 docs 目录](https://github.com/OnStepGuider/OnStepGuider/tree/8f10d1ee8e9c4434133d374ba89d75cc975c1daa/docs)。原创源码沿用 [AGPL-3.0-only](LICENSE)，图片及其他第三方素材适用各自的许可。
+
+- 首屏背景为 [M42 猎户座大星云](https://www.eso.org/public/images/eso1723a/)，署名 ESO/G. Beccari，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，网页通过 CSS 裁切并叠色。
+- 双相机接线图使用 Nikon 提供的 [D5100 照片](https://commons.wikimedia.org/wiki/File:Nikon_D5100_18-55mm_front.jpg)，采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。[接线图 SVG 源文件](https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/assets/hardware-wiring.svg)由主仓库维护。
+- 感谢星友 **0426** 提供图谱 1200KPF 和尼康 D5100 的实机测试记录与截图。
