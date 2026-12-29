@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e16">
+  <title>手机导星入门 · 从接线到第一次锁星｜地平线上 OnStepGuider</title>
+  <link rel="canonical" href="https://onstepguider.github.io/mobile-guiding.html">
+  <meta name="description" content="用安卓手机、导星相机和 OnStep 赤道仪实现自动导星，无需电脑。图解 USB OTG 直连与双相机接线，逐步完成对焦、自动选星、双轴校准和试拍。">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://onstepguider.github.io/mobile-guiding.html">
+  <meta property="og:title" content="手机导星入门 · 从接线到第一次锁星">
+  <meta property="og:description" content="一台安卓手机怎样控制 OnStep 赤道仪？跟着接线图完成选星和校准，再看曲线和试拍照片。">
+  <meta property="og:image" content="https://onstepguider.github.io/assets/preview-guiding.png">
+  <meta property="og:image:alt" content="地平线上演示模式中的锁星画面和双轴误差曲线">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/ic_launcher.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="guide wrap">
+  <header>
+    <a class="brand" href="./"><img src="assets/ic_launcher.png" width="36" height="36" alt="">OnStepGuider</a>
+    <a class="text-link" href="./#devices">查设备兼容性</a>
+  </header>
+
+  <main>
+    <h1>手机导星入门<span class="tagline">从接线到第一次锁星</span></h1>
+    <p>用导星镜和相机拍下星场，安卓手机就能测出星点偏移，向 OnStep 或 OnStepX 赤道仪发送修正指令。选星、校准和导星都在手机上完成，出野无需带电脑，也无需另装 PHD2。</p>
+    <div class="actions">
+      <a class="button primary" href="https://cnb.cool/OnStepGuider/beta/-/releases">下载测试版 APK</a>
+      <a class="button secondary" href="https://github.com/OnStepGuider/OnStepGuider/releases">GitHub 下载</a>
+    </div>
+    <aside><strong>手边没设备？</strong>打开「工具中心 → 使用引导 → 目录 → 无设备演示」，点「自动选星 → 开始导星」。试完点「停止导星」，退出演示后再接实机。</aside>
+
+    <section>
+      <h2>01　接好相机和赤道仪</h2>
+      <p>准备一台支持 USB OTG 的安卓手机，系统需为 Android 7.0 或以上的 64 位 ARM 版本。先通过 Wi-Fi 或蓝牙连接赤道仪，核对站点、时间和坐标，确认状态持续刷新。</p>
+      <p><strong>只用手机导星</strong>　供电足够时，用 OTG 转接线将导星相机直连手机即可。主相机可以独立拍摄。</p>
+      <p><strong>还想用手机控制拍摄</strong>　把两台相机分别接入带独立供电的 USB 扩展坞，再通过 OTG 连接手机。同一台相机一次只能承担一种用途。赤道仪也走 USB 时，扩展坞至少需要三个数据口。</p>
+      <figure>
+        <a href="assets/hardware-wiring.png"><img src="assets/hardware-wiring.png" width="1710" height="1020" alt="安卓手机经 OTG 和扩展坞连接导星相机、主相机，另用 Wi-Fi 或蓝牙连接赤道仪"></a>
+        <figcaption>双相机接线示例。点图放大，具体型号请查<a href="./#devices">设备支持表</a>。</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>02　让导星镜看到清晰的星点</h2>
+      <p>打开「工具中心 → 相机来源 → 一键连接相机」，允许 USB 访问。出现用途选择框时，选「作为导星相机」。在「导星 ▾ → 导星设置 → 光学」核对导星镜焦距、像元尺寸和合并倍数。</p>
+      <p>对准一片有星的天空，确认画面在刷新。双指放大画面，慢慢调焦，让星点变小、轮廓清晰。使用 UVC 摄像头时，「间隔」控制取帧节奏，调到 2 秒并不会让相机曝光 2 秒。</p>
+    </section>
+
+    <section>
+      <h2>03　选星并校准两轴</h2>
+      <p>先<a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Three-Point-Polar-Alignment">对准极轴</a>。确认镜筒和线缆有转动空间，再指向拍摄目标。等架台停稳，确认恒星时跟踪已开启。</p>
+      <p>点<strong>「自动选星 → 开始导星」</strong>。缺少有效校准时，赤道仪会小幅移动，测量星点在两个方向上的位移。先别碰设备，等校准通过、主星锁定，再观察误差曲线。</p>
+      <figure>
+        <a href="assets/preview-guiding.png"><img loading="lazy" src="assets/preview-guiding.png" width="1920" height="864" alt="演示模式中主星锁定在十字线附近，右侧显示蓝色赤经和橙色赤纬误差曲线"></a>
+        <figcaption>离线演示画面。图中的 RMS 仅用于认识界面，实拍精度取决于设备和现场条件。</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>04　确认修正生效，再试拍</h2>
+      <p>检查<strong>脉冲输出</strong>是否开启。关闭时仍会显示曲线，赤道仪却收不到导星修正。SNR 反映星点能否从背景中分辨出来，RMS 反映近期跟踪误差。等曲线稳定，用主相机拍一张，放大看星点是否拖线，再开始连拍。</p>
+      <details>
+        <summary>换了分辨率后，为什么导星变差了？</summary>
+        <p>焦距、相机方向或分辨率改变后，旧的校准可能已不适用。停止导星，核对光学参数，进入「导星 ▾ → 校准数据 → 清除校准」，再重新开始导星。比较两次结果时，一起看丢星次数、角秒误差和试拍照片。</p>
+      </details>
+      <details>
+        <summary>画面有雪花，自动选不到星怎么办？</summary>
+        <p>先确认镜盖已取下、画面连续刷新，再检查对焦、曝光和增益。UVC 可尝试多帧降噪。若做过暗场，核对分辨率与采集参数是否匹配。仍然无星时，查看「工具中心 → 相机诊断」。</p>
+      </details>
+    </section>
+  </main>
+  <footer class="links">
+    <a href="./">返回首页</a>
+    <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星设置详解</a>
+    <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Troubleshooting">常见故障</a>
+  </footer>
+</body>
+</html>
