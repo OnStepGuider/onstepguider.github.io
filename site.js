@@ -113,13 +113,23 @@ document.querySelectorAll("dialog").forEach(dialog => {
   });
 });
 
-const cameras = [...document.querySelectorAll("#cameras details")];
-const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[\s-]+/g, "");
-$(".search input").addEventListener("input", event => {
-  const query = normalize(event.target.value);
-  for (const camera of cameras) {
-    const keys = camera.querySelector("summary").textContent + (camera.dataset.keys || "");
-    camera.hidden = !normalize(keys).includes(query);
-  }
-  $(".empty").hidden = cameras.some(camera => !camera.hidden);
+// Search only known capabilities. A note such as “暂不作为主相机” must not count as a match.
+const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[-‐‑–—]/g, "");
+const devices = [...document.querySelectorAll("#cameras details")].map(row => {
+  const keywords = normalize(row.dataset.keys);
+  const roles = keywords.includes("导星") && keywords.includes("相机") ? " 导星相机" : "";
+  return { row, keywords: (keywords + roles).replace(/\s+/g, "") };
 });
+const deviceSearch = $(".search input");
+function filterDevices() {
+  const terms = normalize(deviceSearch.value).match(/[a-z0-9]+|[\u4e00-\u9fffα]+/g) || [];
+  let count = 0;
+  for (const { row, keywords } of devices) {
+    row.hidden = !terms.every(term => keywords.includes(term));
+    if (!row.hidden) count++;
+  }
+  $(".empty").hidden = count !== 0;
+  $(".matches").textContent = terms.length ? "找到 " + count + " 项设备或系列" : "";
+}
+deviceSearch.addEventListener("input", filterDevices);
+filterDevices();

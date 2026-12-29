@@ -164,6 +164,11 @@ figcaption span { min-width: 155px; }
 .tested h3 { color: var(--sun); font-size: 14px; font-weight: 560; margin: 0 0 8px; }
 .tested p { font-size: 15px; margin: 4px 0; }
 .tested strong { color: var(--ink); font-weight: 600; font-size: 17px; }
+.field-guide { margin-top: 36px; }
+.field-guide h3 { margin: 0 0 6px; font-size: 18px; }
+.field-guide summary { justify-content: space-between; font-size: 15px; }
+.devices details a { color: var(--sun); text-decoration: underline; text-underline-offset: 3px; }
+.matches:not(:empty) { margin-top: 12px; font-size: 14px; }
 .catalog { min-width: 0; }
 .search {
   display: flex; align-items: center; gap: 12px; padding: 11px 17px;
@@ -181,7 +186,7 @@ summary {
 }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: ""; width: 7px; height: 7px; flex: none; margin: -3px 5px 0 0; border: solid #a5aab9; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
-summary span { margin-left: auto; color: var(--muted); font-weight: 400; font-size: 13px; text-align: right; }
+summary span { flex-shrink: 0; max-width: 46%; margin-left: auto; color: var(--muted); font-weight: 400; font-size: 13px; text-align: right; text-wrap: balance; }
 summary .verified { color: #86ddc5; }
 summary:hover, details[open] summary { color: var(--sun); }
 details[open] summary::after { transform: rotate(225deg); margin-top: 4px; }

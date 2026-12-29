@@ -6,7 +6,8 @@
 
 ## 更新官网
 
-- 在 [index.html](index.html) 核对版本号、发布链接和已实测设备，保留待实测机型的说明。
+- 根据 [GitHub Releases](https://github.com/OnStepGuider/OnStepGuider/releases) 和[设备支持表](https://github.com/OnStepGuider/OnStepGuider#设备支持)核对版本号、发布链接和实测范围。设备列表的 `data-keys` 包含品牌、型号和用途，修改后试搜「佳能 R10」「UVC 导星」和「图谱 1200KPF」。
+- 将首页、样式和脚本与[主仓库的网页副本](https://github.com/OnStepGuider/OnStepGuider/tree/master/docs)保持一致。两份首页都指向官网根地址，只有本站根目录发布 [robots.txt](robots.txt) 和 [sitemap.xml](sitemap.xml)。
 - 把图片放在 [assets/](assets/)，用相对路径引用。更新实机轮播时，一并核对 [site.js](site.js) 中的图注、测试条件和替代文本。
 - 推送前在电脑和手机上检查首页、轮播、接线图和下载入口。发布进度见 [Actions](https://github.com/OnStepGuider/onstepguider.github.io/actions)。
 
