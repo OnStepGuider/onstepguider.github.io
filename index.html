@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://onstepguider.github.io/">
   <meta name="description" content="地平线上 OnStepGuider 是开源安卓手机导星软件。连接 OnStep 或 OnStepX 赤道仪，用 UVC 摄像头或天文相机导星，完成三点极轴对准、星图 GOTO 和长曝光连拍。查询相机实测记录、查看接线图并下载测试版 APK。">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="地平线上 OnStepGuider">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://onstepguider.github.io/">
   <meta property="og:title" content="手机导星与深空摄影｜地平线上 OnStepGuider 安卓版">
@@ -19,18 +20,32 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://onstepguider.github.io/#app",
     "name": "地平线上",
     "alternateName": "OnStepGuider",
     "url": "https://onstepguider.github.io/",
     "description": "开源安卓手机导星软件，连接导星相机和 OnStep 或 OnStepX 赤道仪，自动修正跟踪误差，支持三点极轴对准、离线寻星和长曝光拍摄。",
     "operatingSystem": "Android 7.0+ (arm64-v8a)",
     "applicationCategory": "PhotographyApplication",
+    "applicationSubCategory": "天文摄影",
     "isAccessibleForFree": true,
     "inLanguage": "zh-CN",
     "downloadUrl": "https://github.com/OnStepGuider/OnStepGuider/releases",
     "sameAs": "https://github.com/OnStepGuider/OnStepGuider",
     "image": "https://onstepguider.github.io/assets/ic_launcher.png",
     "screenshot": "https://onstepguider.github.io/assets/preview-polar-d5100-adjustment.png"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://onstepguider.github.io/#website",
+    "url": "https://onstepguider.github.io/",
+    "name": "地平线上",
+    "alternateName": "OnStepGuider",
+    "inLanguage": "zh-CN",
+    "about": { "@id": "https://onstepguider.github.io/#app" }
   }
   </script>
   <link rel="icon" href="assets/ic_launcher.png" type="image/png" sizes="192x192">
@@ -156,6 +171,10 @@
         </div>
         <div class="field-guide">
           <h3>拍摄前常见问题</h3>
+          <details>
+            <summary>手机导星和星图寻星有什么区别？</summary>
+            <p>寻星帮你找到拍摄目标。导星用相机连续拍下星场，手机测出星点的偏移，再给赤道仪发送修正指令，减少长曝光时的星点拖线。第一次使用可以跟着<a href="mobile-guiding.html">手机导星教程</a>接线和锁星。</p>
+          </details>
           <details>
             <summary>手机导星需要电脑运行 PHD2 吗？</summary>
             <p>不需要。地平线上在手机端完成选星、校准和导星修正，部分算法移植自 PHD2。首次使用请先<a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">连接导星相机并校准</a>。</p>

@@ -11,6 +11,12 @@
 - 把图片放在 [assets/](assets/)，用相对路径引用。更新实机轮播时，一并核对 [site.js](site.js) 中的图注、测试条件和替代文本。
 - 推送前在电脑和手机上检查首页、轮播、接线图和下载入口。发布进度见 [Actions](https://github.com/OnStepGuider/onstepguider.github.io/actions)。
 
+## 必应收录与镜像
+
+- 官网首页和教程各有一个首选网址。项目副本 `/OnStepGuider/` 下的同名页面保留访问，`canonical`、`og:url` 和结构化数据里的页面地址逐页指向官网，教程指向教程。
+- [robots.txt](robots.txt) 允许抓取并声明[站点地图](sitemap.xml)。地图只列官网页面，每次实质性修改正文时更新对应的 `lastmod`，使用实际修改时间和时区。只修改样式、维护说明或镜像时保留原时间。
+- 在 [Bing Webmaster Tools](https://www.bing.com/webmasters/) 中检查官网网址的抓取和索引状态。不要把 APK 签名材料、访问令牌或站长平台凭据写入网页或 Git 历史。
+
 ## 来源与致谢
 
 官网迁自 [OnStepGuider 的 docs 目录](https://github.com/OnStepGuider/OnStepGuider/tree/8f10d1ee8e9c4434133d374ba89d75cc975c1daa/docs)。原创源码沿用 [AGPL-3.0-only](LICENSE)，图片及其他第三方素材适用各自的许可。
