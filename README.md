@@ -23,4 +23,5 @@
 
 - 首屏背景为 [M42 猎户座大星云](https://www.eso.org/public/images/eso1723a/)，署名 ESO/G. Beccari，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，网页通过 CSS 裁切并叠色。
 - 双相机接线图使用 Nikon 提供的 [D5100 照片](https://commons.wikimedia.org/wiki/File:Nikon_D5100_18-55mm_front.jpg)，采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。[接线图 SVG 源文件](https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/assets/hardware-wiring.svg)由主仓库维护。
-- 感谢星友 **0426** 提供图谱 1200KPF 和尼康 D5100 的实机测试记录与截图。
+- 感谢星友 **0426** 实测图谱 1200KPF、尼康 D5100 和佳能 EOS R10，提供现场截图和测试记录。感谢星友 **╄→遺莣Dê** 实测富士 X-T3 并反馈手动对焦问题。
+- **tifisht** 实测索尼 A7M4，**泡面不放辣就好了** 实测索尼 610（完整型号待核对）。
