@@ -1,0 +1,112 @@
+/* Match the home page's night palette and keep the photo above the controls. */
+.support-hero {
+  padding: calc(var(--header) + clamp(28px, 4vw, 62px)) 0 52px;
+  background:
+    linear-gradient(180deg, #080b17f2, #0b0e161a 60%, var(--night)),
+    linear-gradient(95deg, #0b0e16 6%, #0b0e16cc 40%, #0b0e1640 75%, #0b0e1680),
+    url("assets/orion-m42.jpg") center 59% / cover;
+}
+.support-hero .wrap, .support-links, .filters, .roles, .result-line, .maker h2, .state {
+  display: flex;
+  align-items: center;
+}
+[hidden] { display: none !important; }
+.support-hero .wrap { justify-content: space-between; gap: 24px; }
+h1 { font-size: clamp(36px, 4vw, 56px); margin: 0 0 10px; }
+.support-hero p { color: #c8ccda; }
+.support-links { gap: 22px; flex-wrap: wrap; font-size: 15px; }
+.support-links a, .notes a { display: inline-flex; align-items: center; gap: 6px; }
+.support-links .button { min-height: 44px; padding: 0 18px; border-radius: 10px; font-size: 15px; }
+.support-links .icon, .notes .icon { width: 1em; height: 1em; }
+.filters { gap: 24px; scroll-margin-top: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.search { flex: 1; }
+.roles { gap: 4px; }
+.roles button, .brand-list button { padding: 9px 16px; font-size: 15px; color: #c4cbda; border-radius: 9px; }
+.roles button:hover, .brand-list button:hover { background: #ffffff0b; color: white; }
+button[aria-pressed="true"], button[aria-pressed="true"]:hover { color: var(--sun); background: #ffad7619; }
+.directory-body { display: grid; grid-template-columns: minmax(195px, 19%) 1fr; gap: 5%; padding-top: 24px; }
+.brand-list { align-self: start; position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; scrollbar-width: thin; }
+.brand-list button { display: block; width: 100%; text-align: left; padding: 8px 14px; }
+.brand-list h2 { font-weight: 480; color: var(--muted); font-size: 13px; margin: 20px 14px 5px; }
+.brand-list button:focus-visible { outline-offset: -2px; }
+.results { min-width: 0; }
+.result-line { gap: 18px; color: var(--muted); font-size: 14px; }
+#total { margin-right: auto; }
+#reset { color: var(--sun); }
+select {
+  font: inherit; color: #e1e5f1; background: var(--glass); padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 9px; cursor: pointer;
+}
+#pick-brand { display: none; }
+.maker { margin: 32px 0 46px; scroll-margin-top: 24px; }
+.maker:first-child { margin-top: 20px; }
+.maker h2 { gap: 10px; font-size: 22px; font-weight: 650; padding-bottom: 9px; border-bottom: 1px solid var(--line); }
+.maker h2 small { color: var(--muted); font-size: 16px; font-weight: 460; }
+.maker h2 .icon { width: 23px; height: 23px; stroke-width: 1.6; color: var(--sun); }
+.maker details { scroll-margin-top: 16px; }
+.maker summary {
+  display: grid; grid-template-columns: minmax(200px, 31%) 1fr auto 12px;
+  gap: 18px; padding: 17px 5px; font-size: 16px;
+}
+.maker summary strong { font-weight: 600; }
+.maker summary small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); margin-top: 4px; }
+.maker summary span { max-width: none; margin: 0; text-align: left; text-wrap: initial; }
+.maker summary .scope { font-size: 15px; color: #c9cfde; }
+.state { gap: 7px; color: var(--muted); white-space: nowrap; }
+.state::before { content: ""; border-radius: 50%; width: 7px; height: 7px; background: currentColor; }
+[data-state="tested"] .state { color: #7ae0bd; }
+[data-state="partial"] .state { color: #9ac6ff; }
+[data-state="issue"] .state { color: #ff938d; }
+.notes { font-size: 14px; padding: 17px 20px; margin-bottom: 14px; border-radius: 12px; background: var(--glass); }
+.notes p { color: #cdd3e1; padding: 0; font-size: inherit; margin-bottom: 8px; }
+.notes a { color: var(--sun); margin: 4px 20px 0 0; }
+.notes a:hover, #reset:hover { text-decoration: underline; text-underline-offset: 4px; }
+.notes .permalink { color: var(--muted); }
+.no-results { text-align: center; padding-block: 56px; }
+.no-results h2, .support-note h2 { font-size: 20px; }
+.no-results p, .support-note p { font-size: 15px; color: var(--muted); margin: 10px 0; }
+.support-note { padding: 24px 28px; border: 1px solid var(--line); border-radius: 14px; margin: 36px 0 60px; }
+.support-note .support-links { margin-top: 16px; }
+footer { border-top: 1px solid var(--line); }
+@media (max-width: 1070px) {
+  .roles button { padding-inline: 11px; }
+  .directory-body { gap: 3%; }
+  .maker summary { gap: 12px; }
+  .maker summary .scope { font-size: 14px; }
+}
+@media (max-width: 900px) {
+  .directory-body { display: block; padding-top: 16px; }
+  .brand-list { display: none; }
+  #pick-brand { display: block; }
+  .filters { flex-direction: column; align-items: stretch; gap: 12px; padding-bottom: 14px; }
+  .roles { justify-content: space-between; }
+  .roles button { flex: auto; }
+  .result-line { flex-wrap: wrap; gap: 8px 14px; }
+}
+@media (max-width: 700px) {
+  .support-hero { padding: calc(var(--header) + 22px) 0 24px; }
+  .support-hero .wrap { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .support-hero p { font-size: 14px; }
+  .support-links, .support-links .button { font-size: 14px; }
+  .support-links .button { padding: 0 14px; min-height: 38px; }
+  .search { padding: 10px 12px; gap: 8px; }
+  input::placeholder { font-size: 13px; }
+  .roles { gap: 0; }
+  .roles button { font-size: 14px; padding: 10px 4px; }
+  .result-line { font-size: 13px; }
+  #pick-brand, #pick-state { min-width: 0; padding: 8px; width: 45%; flex-grow: 1; }
+  #total { order: 1; width: 55%; }
+  #reset { order: 2; }
+  .maker, .maker:first-child { margin: 22px 0 30px; }
+  .maker h2 { font-size: 19px; padding-bottom: 8px; gap: 8px; }
+  .maker h2 small { font-size: 14px; }
+  .maker summary { grid-template-columns: 1fr auto 10px; gap: 6px 12px; padding: 14px 1px; }
+  .maker summary .scope { grid-row: 2; grid-column: 1 / -1; }
+  .maker summary .state { font-size: 12px; }
+  .support-note, .notes { padding: 15px; }
+  .support-note p { font-size: 14px; }
+}
+@media (max-width: 365px) {
+  .roles button { font-size: 13px; padding-inline: 2px; }
+  input::placeholder { font-size: 12px; }
+}

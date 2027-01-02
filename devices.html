@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e16">
+  <title>设备支持｜导星相机、主相机与赤道仪兼容性查询 · 地平线上 OnStepGuider</title>
+  <link rel="canonical" href="https://onstepguider.github.io/devices.html">
+  <meta name="description" content="按品牌和型号查询 OnStepGuider 的设备支持。查看尼康、索尼、佳能、富士、图谱、QHY、振旺、玩家一号、UVC 和 OnStep 赤道仪的连接方式、实测功能和已知问题。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="地平线上 OnStepGuider">
+  <meta property="og:url" content="https://onstepguider.github.io/devices.html">
+  <meta property="og:title" content="设备支持 · 地平线上 OnStepGuider">
+  <meta property="og:description" content="查型号、看接法，了解哪些功能已经过实机验证。">
+  <meta property="og:image" content="https://onstepguider.github.io/assets/hardware-wiring.png">
+  <meta property="og:image:alt" content="安卓手机、主相机、导星相机和赤道仪的连接示例">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "OnStepGuider 设备支持",
+    "url": "https://onstepguider.github.io/devices.html",
+    "inLanguage": "zh-CN",
+    "about": {"@id": "https://onstepguider.github.io/#app"},
+    "isPartOf": {"@type": "WebSite", "url": "https://onstepguider.github.io/"}
+  }
+  </script>
+  <link rel="icon" href="assets/ic_launcher.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="devices.css">
+  <script src="site.js" defer></script>
+  <script src="devices.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.8 1.3 3.5.9.1-.7.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.9 11.9 0 0 1 6 0C17.5 4.8 18.4 5 18.4 5c.7 1.7.2 3 .1 3.3a4.6 4.6 0 0 1 1.3 3.2c0 4.5-2.8 5.5-5.4 5.8.4.3.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/><path d="M18 10h1"/></symbol>
+    <symbol id="icon-astro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><rect x="10" y="10" width="4" height="4" rx=".5"/></symbol>
+    <symbol id="icon-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="m16 10 6-3v10l-6-3"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="icon-mount" viewBox="0 0 24 24"><path d="m6 8 13-6 2 5-13 6-2-5Zm-2 2-2 1 1 3 2-1m6-1v3l-5 7m5-7 5 7m-5-7v6"/></symbol>
+  </svg>
+
+  <header class="wrap masthead">
+    <a class="brand" href="index.html"><img src="assets/ic_launcher.png" width="48" height="48" alt="">OnStepGuider</a>
+    <nav id="navigation" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="index.html#features">核心功能</a>
+      <a href="devices.html" aria-current="page">设备支持</a>
+      <a href="index.html#join">参与贡献</a>
+      <a href="index.html#credits">开源与致谢</a>
+      <a href="https://github.com/OnStepGuider/OnStepGuider/discussions/categories/出野分享">出野分享 <svg class="icon"><use href="#out"/></svg></a>
+    </nav>
+    <a class="github" href="https://github.com/OnStepGuider/OnStepGuider"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+    <button type="button" class="menu" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </header>
+  <main id="main">
+    <div class="support-hero">
+      <div class="wrap">
+        <div>
+          <h1>设备支持</h1>
+          <p>查找你的设备，查看接线方式、实测功能和使用限制。</p>
+        </div>
+        <div class="support-links">
+          <a href="assets/hardware-wiring.png">双相机接线图 <svg class="icon"><use href="#out"/></svg></a>
+          <a class="button primary" href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=device_support.yml">提交实测 <svg class="icon"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap directory">
+      <div class="filters" hidden>
+        <label class="search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input id="query" type="search" aria-label="搜索品牌、型号或接口" placeholder="搜索品牌、型号或接口，如 A7M4、QHY5L-II" autocomplete="off" aria-controls="records">
+        </label>
+        <div class="roles" role="group" aria-label="按用途筛选">
+          <button type="button" data-role="" aria-pressed="true">全部用途</button>
+          <button type="button" data-role="main" aria-pressed="false">主相机</button>
+          <button type="button" data-role="guide" aria-pressed="false">导星相机</button>
+          <button type="button" data-role="mount" aria-pressed="false">赤道仪</button>
+          <button type="button" data-role="focus" aria-pressed="false">电调焦</button>
+        </div>
+      </div>
+      <div class="directory-body">
+        <aside class="brand-list" hidden aria-label="按品牌筛选">
+          <button type="button" data-brand="" aria-pressed="true">全部品牌</button>
+        </aside>
+        <div class="results">
+          <div class="result-line" hidden>
+            <select id="pick-brand" aria-label="品牌或接口"><option value="">全部品牌</option></select>
+            <p id="total" role="status"></p>
+            <button type="button" id="reset" hidden>清除筛选</button>
+            <select id="pick-state" aria-label="验证状态">
+              <option value="">全部状态</option>
+              <option value="tested">已有实测</option>
+              <option value="partial">部分验证</option>
+              <option value="pending">待实测</option>
+              <option value="issue">已知问题</option>
+            </select>
+          </div>
+          <div id="records">
+            <section class="maker" id="nikon" data-family="单反与微单">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-camera"/></svg>尼康 <small>Nikon</small></h2>
+              <details id="nikon-d5100" data-roles="main" data-state="tested" data-keys="单反 raw14 frelit 04b0 0429 三点极轴 对极轴 解算 拍摄">
+                <summary>
+                  <strong>D5100<small>主相机 · USB PTP / FReLIT</small></strong>
+                  <span class="scope">遥控拍摄、三点极轴与 RAW14 直读</span>
+                  <span class="state">已有实测</span>
+                </summary>
+                <div class="notes">
+                  <p>0426 用 D5100 搭配图谱 1200KPF，实测了遥控拍摄和三点极轴。普通拍摄先选 USB PTP。</p>
+                  <p>在「主相机 → 设备 → 尼康 D5100 连接方式」可切到 FReLIT，重连后生效。RAW14 直读仅适用 v1.01b 固件和高速 USB，仅限非商业用途。普通 PTP 的自动 B 门仍待验证。</p>
+                  <a href="assets/preview-polar-d5100-adjustment.png">查看极轴实拍 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#nikon-d5100" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="nikon-z5" data-roles="main" data-state="partial" data-keys="微单 z5 04b0 0448 拍摄 jpeg 三点极轴 解算">
+                <summary>
+                  <strong>Z5<small>主相机 · USB PTP</small></strong>
+                  <span class="scope">已拍照回传，长时间连接待复测</span>
+                  <span class="state">部分验证</span>
+                </summary>
+                <div class="notes">
+                  <p>已有联机拍摄和三点极轴采样时回传 JPEG 的记录。机身选照片模式、M 档和全尺寸 JPEG。</p>
+                  <p>有连接中断反馈。连续试拍两张，核对手机上的照片是否更新。拍摄成功不能说明整晚连接稳定。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#nikon-z5" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="nikon-d610" data-roles="main" data-state="partial" data-keys="单反 拍摄">
+                <summary>
+                  <strong>D610<small>主相机 · USB PTP</small></strong>
+                  <span class="scope">机身实测可用，具体功能待补充</span>
+                  <span class="state">部分验证</span>
+                </summary>
+                <div class="notes">
+                  <p>泡面不放辣就好了反馈 D610 实测可用。请选普通 PTP，先用 M 档和 1 秒快门试拍。</p>
+                  <p>取景、照片回传和 B 门仍待分别确认。D5100 的 FReLIT 直读模式不适用于 D610。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#nikon-d610" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="nikon-z30" data-roles="main" data-state="pending" data-keys="微单 04b0 0452 拍摄">
+                <summary>
+                  <strong>Z30<small>主相机 · USB MTP / PTP</small></strong>
+                  <span class="scope">已加入专项识别，遥控拍摄待验证</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>用可传数据的 USB 线直连手机，允许 App 访问相机。选用机身提供的 MTP/PTP 连接模式。</p>
+                  <p>需逐项确认连接、拍照回传、实时取景和 B 门。若列表里没有机身，请反馈固件版本与 USB 模式。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#nikon-z30" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="nikon-ptp" data-roles="main" data-state="pending" data-keys="单反 拍摄">
+                <summary>
+                  <strong>其他尼康单反<small>主相机 · USB PTP</small></strong>
+                  <span class="scope">按机身开放的快门和存储能力试用</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>在机身选 M 档、单拍、JPEG 和短曝光。连接后先确认型号和快门档位，再试拍。</p>
+                  <p>仅手机保存需要机身支持内存拍摄。部分型号只提供常规快门，B 门需单独验证。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#nikon-ptp" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="sony" data-family="单反与微单">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-camera"/></svg>索尼 <small>Sony</small></h2>
+              <details id="sony-a7m4" data-roles="main" data-state="tested" data-keys="微单 alpha7iv a7iv a7m4 ilce-7m4 054c 0da7 拍摄 电脑遥控">
+                <summary>
+                  <strong>A7M4 / α7 IV<small>主相机 · USB PC Remote</small></strong>
+                  <span class="scope">已连接并拍摄，取景与 B 门待复测</span>
+                  <span class="state">已有实测</span>
+                </summary>
+                <div class="notes">
+                  <p>tifisht 实测 A7M4（ILCE-7M4）可用，已有 PC Remote 连接和拍摄成功记录。</p>
+                  <p>在机身选择「电脑遥控 / PC Remote」，退出回放和 USB 直播。先试拍 1 秒 JPEG，分别检查存储卡和手机。取景、回传格式、B 门仍需分项验证。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#sony-a7m4" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="sony-alpha" data-roles="main" data-state="pending" data-keys="alpha α 微单 拍摄 电脑遥控">
+                <summary>
+                  <strong>其他 Alpha 微单<small>主相机 · USB PC Remote</small></strong>
+                  <span class="scope">可试用电脑遥控，需机身支持</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>使用 USB 电脑遥控模式。手机能读取存储卡，并不能确认相机允许遥控快门。</p>
+                  <p>机身允许时可选手机、机身或双存。仅机身保存时，无法使用拍照回传解算。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Main-Camera-DSLR">主相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#sony-alpha" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="canon" data-family="单反与微单">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-camera"/></svg>佳能 <small>Canon</small></h2>
+              <details id="canon-r10" data-roles="main" data-state="partial" data-keys="eosr10 r10 微单 ptp 拍摄 jpeg">
+                <summary>
+                  <strong>EOS R10<small>主相机 · USB 遥控</small></strong>
+                  <span class="scope">机身实测可用，取景与 B 门待验证</span>
+                  <span class="state">部分验证</span>
+                </summary>
+                <div class="notes">
+                  <p>0426 反馈 EOS R10 测试通过，尚未逐项确认取景、B 门和 JPEG 回传。</p>
+                  <p>先插入可写存储卡，选择照片模式、M 档、单拍、手动对焦和大尺寸 JPEG。先试仅机身，再试手机和机身。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/CANON_EOS.md">佳能连接说明 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#canon-r10" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="canon-eos" data-roles="main" data-state="pending" data-keys="eos eosr 单反 微单 ptp jpeg 拍摄 三点极轴 解算">
+                <summary>
+                  <strong>EOS 单反 / EOS R 微单<small>主相机 · USB 遥控</small></strong>
+                  <span class="scope">写卡后读取 JPEG，RAW 留在机身</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>如有「选择 USB 连接应用程序」，请选择「照片导入/遥控」。关闭无线连接，先确认能写卡。</p>
+                  <p>手机回传需要机身允许读图。当前没有仅手机模式，不回传 CR2 / CR3。此方案不覆盖 EOS M 和 PowerShot。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/CANON_EOS.md">佳能连接说明 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#canon-eos" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="fuji" data-family="单反与微单">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-camera"/></svg>富士 <small>Fujifilm</small></h2>
+              <details id="fuji-xt3" data-roles="main" data-state="partial" data-keys="fuji xt3 微单 ptp 拍摄 jpeg 自动对焦">
+                <summary>
+                  <strong>X-T3<small>主相机 · USB 联机拍摄</small></strong>
+                  <span class="scope">自动对焦可拍摄并回传 JPEG</span>
+                  <span class="state">部分验证</span>
+                </summary>
+                <div class="notes">
+                  <p>╄→遺莣Dê 已验证自动对焦时的遥控拍摄和 JPEG 回传。机身选「USB 联机拍摄 自动」或「固定」。</p>
+                  <p>手动对焦和拍照后恢复取景曾有问题，修复后仍需在不同设置下复测。拍完请确认画面继续刷新，并核对手机和卡上的副本。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/FUJIFILM_USB.md">富士联机说明 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#fuji-xt3" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="fuji-gfx" data-roles="main" data-state="pending" data-keys="fuji x系列 gfx 微单 ptp 拍摄 jpeg 三点极轴 解算">
+                <summary>
+                  <strong>其他 X 系列 / GFX<small>主相机 · USB 联机拍摄</small></strong>
+                  <span class="scope">支持联机的机身可试拍 JPEG</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>使用 USB 联机拍摄模式。读卡、网络摄像头和 RAW 转换模式无法遥控拍照。</p>
+                  <p>固定联机模式可能不写卡。先确认手机能收到本次 JPEG，再检查机身回放。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/blob/master/docs/FUJIFILM_USB.md">富士联机说明 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#fuji-gfx" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="touptek" data-family="天文相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-astro"/></svg>图谱 <small>ToupTek</small></h2>
+              <details id="touptek-1200kpf" data-main-state="pending" data-roles="guide main" data-state="tested" data-keys="天文相机 1200kpf 导星相机 拍摄 fits">
+                <summary>
+                  <strong>GPCMOS01200KPF<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">已实测导星，主相机拍摄待验证</span>
+                  <span class="state">已有实测</span>
+                </summary>
+                <div class="notes">
+                  <p>0426 使用这台相机完成了导星测试，搭配尼康 D5100 拍摄。现场截图记录了 1 秒曝光时的星场与校准过程。</p>
+                  <p>插入后选「作为导星相机」，确认持续出图再选星。主相机模式已接入 FITS 单拍和连拍，仍需实机验证。</p>
+                  <a href="assets/preview-guiding-1200kpf.png">查看现场截图 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#touptek-1200kpf" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="touptek-other" data-roles="guide main" data-state="pending" data-keys="天文相机 toupcam 贴牌 导星相机 拍摄 fits">
+                <summary>
+                  <strong>其他图谱与部分贴牌机型<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">按驱动识别结果试用导星和 FITS 拍摄</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>选择用途后检查相机型号、分辨率和实时星场。主相机模式请先存一张 FITS。</p>
+                  <p>贴牌设备的 USB 标识和固件可能不同。若识别失败，请附品牌、完整型号与 USB 标识。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#touptek-other" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="qhy" data-family="天文相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-astro"/></svg>QHY</h2>
+              <details id="qhy-5" data-roles="guide main" data-state="issue" data-keys="qhyccd qhy5ii qhy5lii qhy5liim qhy5iim 1618 0920 0921 天文相机 导星相机 拍摄 fits 8bit">
+                <summary>
+                  <strong>QHY5-II / QHY5L-II<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">QHY5L-II-M 有取帧失败反馈</span>
+                  <span class="state">已知问题</span>
+                </summary>
+                <div class="notes">
+                  <p>实验性 8 位采集。QHY5L-II-M 在导星时可能拿不到首帧，作为主相机也可能在连接成功后拍摄失败。</p>
+                  <p>出野前分别检查连续出图和 FITS 保存。遇到问题请记录固件加载前后是否重新弹出 USB 授权、曝光参数和失败提示。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=equipment.yml">反馈取帧问题 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#qhy-5" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="zwo" data-family="天文相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-astro"/></svg>振旺 <small>ZWO</small></h2>
+              <details id="zwo-asi" data-roles="guide main" data-state="pending" data-keys="天文相机 zwo asi 导星相机 拍摄 fits">
+                <summary>
+                  <strong>ASI 系列<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">已接入导星与 FITS 单拍、连拍</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>使用 ASI 相机驱动。允许 USB 访问后选用途，先确认持续出图，再试一张 FITS。</p>
+                  <p>待补充具体机型和有效采集位深。此条只涵盖相机，其他振旺配件需分别适配。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#zwo-asi" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="player-one" data-family="天文相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-astro"/></svg>玩家一号 <small>Player One</small></h2>
+              <details id="player-one-camera" data-roles="guide main" data-state="pending" data-keys="poa playerone 天文相机 导星相机 拍摄 fits">
+                <summary>
+                  <strong>Player One 天文相机<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">已接入导星与 FITS 单拍、连拍</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>授权 USB 后检查 SDK 能否识别型号。作为导星相机时先检查暗场和星点，拍摄模式先试一张 FITS。</p>
+                  <p>实际采集格式取决于机身提供的选项，欢迎补充型号、位深和测试结果。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#player-one-camera" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="uvc" data-family="通用相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-video"/></svg>UVC <small>免驱摄像头</small></h2>
+              <details id="uvc-camera" data-main-state="pending" data-roles="guide main" data-state="partial" data-keys="摄像头 摄像机 导星相机 uvc 免驱 usb 相机 mjpg mjpeg yuy2 jpeg mp4 录像 拍摄 多帧降噪">
+                <summary>
+                  <strong>USB 视频设备<small>导星相机 / 主相机 · USB</small></strong>
+                  <span class="scope">已有导星试用，部分设备出现断联</span>
+                  <span class="state">部分验证</span>
+                </summary>
+                <div class="notes">
+                  <p>导星支持多帧降噪。先用较低分辨率检查连续出图，再逐步提高。三点极轴里的采样间隔只控制取帧节奏。</p>
+                  <p>主相机模式可拍 JPEG、录无声 MP4。遇到断联请分别试直连和独立供电扩展坞，并记录分辨率和视频格式。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#uvc-camera" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="android" data-family="通用相机">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>安卓 <small>Android</small></h2>
+              <details id="android-camera" data-roles="guide" data-state="pending" data-keys="安卓 手机 camera2 系统相机 摄像头 导星相机">
+                <summary>
+                  <strong>手机内置相机<small>导星相机 · Camera2</small></strong>
+                  <span class="scope">已有连接记录，持续导星待验证</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>选择系统相机并授权，先确认能连续拍到清晰星点。可用曝光时间和增益由手机提供。</p>
+                  <p>目前仅接入导星画面。仍需按手机型号验证对焦、校准和持续导星效果。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider/wiki/Autoguiding-and-Cameras">导星相机手册 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#android-camera" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+            <section class="maker" id="onstep" data-family="赤道仪与配件">
+              <h2><svg class="icon" aria-hidden="true"><use href="#icon-mount"/></svg>OnStep / OnStepX</h2>
+              <details id="onstep-mount" data-roles="mount" data-state="tested" data-keys="onstep onstepx 赤道仪 wifi tcp 蓝牙 bluetooth spp ble usb 串口 lx200 goto 三点极轴 导星">
+                <summary>
+                  <strong>赤道仪控制器<small>赤道仪 · Wi-Fi / 蓝牙 / USB</small></strong>
+                  <span class="scope">蓝牙连接与转轴已实测，支持 GOTO 和导星修正</span>
+                  <span class="state">已有实测</span>
+                </summary>
+                <div class="notes">
+                  <p>已有蓝牙 SPP 连接和实地转轴记录。蓝牙入口会自动选择 SPP 或 BLE，也可用 Wi-Fi TCP 或 USB 串口连接。</p>
+                  <p>先核对站点、时间和跟踪状态。三点极轴自动转轴请用固定速率，自定义速率请手动采点。不同固件的限位和停轴行为需现场确认。</p>
+                  <a href="assets/preview-mount-bluetooth.png">查看连接界面 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#onstep-mount" class="permalink">本条链接</a>
+                </div>
+              </details>
+              <details id="onstep-focus" data-roles="focus" data-state="pending" data-keys="电动调焦器 电调焦 自动对焦 调焦马达 步数 focuser">
+                <summary>
+                  <strong>OnStep 电调焦<small>电调焦 · 经赤道仪控制</small></strong>
+                  <span class="scope">手动粗调、细调与自动测焦</span>
+                  <span class="state">待实测</span>
+                </summary>
+                <div class="notes">
+                  <p>需要 OnStep 固件开启调焦器。粗调需要连续移动和停止，细调与自动扫描需要相对移动。</p>
+                  <p>先在安全行程内以小步数试动，观察电机是否实际转动。自动测焦根据相机画面判断清晰度，独立 USB 调焦器不在此项范围内。</p>
+                  <a href="https://github.com/OnStepGuider/OnStepGuider#设备支持">查看设备要求 <svg class="icon"><use href="#out"/></svg></a>
+                  <a href="devices.html#onstep-focus" class="permalink">本条链接</a>
+                </div>
+              </details>
+            </section>
+          </div>
+          <div class="no-results" hidden>
+            <h2>没找到符合条件的设备</h2>
+            <p>试试只搜品牌或系列名。暂未收录的型号也可以申请适配。</p>
+            <a class="text-link" href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=device_support.yml">申请设备支持 <svg class="icon"><use href="#out"/></svg></a>
+          </div>
+          <section class="support-note">
+            <h2>出野前先试一次</h2>
+            <p>请用支持 OTG 的 64 位 ARM 安卓手机（Android 7.0 及以上）。先确认导星相机持续出图、主相机能保存新照片，再用独立供电的扩展坞同时接入。每台相机一次只能选一种用途。</p>
+            <p>实测结论只适用于列出的型号和功能。若遇到断联或取帧失败，请记录 App 版本、机身固件、接法和失败步骤。公开提交前请遮住序列号和位置。</p>
+            <div class="support-links">
+              <a class="text-link" href="mobile-guiding.html">手机导星入门 <svg class="icon"><use href="#arrow"/></svg></a>
+              <a class="text-link" href="https://github.com/OnStepGuider/OnStepGuider/issues/new?template=equipment.yml">报告设备故障 <svg class="icon"><use href="#out"/></svg></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="index.html"><img src="assets/ic_launcher.png" alt="" width="36" height="36">OnStepGuider</a>
+    <div class="links">
+      <a href="https://github.com/OnStepGuider/OnStepGuider/releases/tag/v0.2.9">适配记录 · v0.2.9</a>
+      <a href="https://www.eso.org/public/images/eso1723a/">背景图 · ESO/G. Beccari</a>
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0（裁切、叠色）</a>
+    </div>
+  </footer>
+</body>
+</html>
